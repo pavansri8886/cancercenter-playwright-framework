@@ -1,0 +1,10 @@
+{
+    "typeOfReport": "ICCR - Invasive Carcinoma of the Breast",
+    "GivenName": "Demo",
+    "LastName": "Testpatient",
+    "PatientIdentifiers": "T0000X",
+    "DOB": "2000-01-01",
+    "DOR": "2025-01-01",
+    "LabNumber": "0001",
+    "measurement": "100"
+}
